@@ -1,5 +1,5 @@
 ![DOTween](https://raw.githubusercontent.com/Demigiant/dotween/develop/screenshots/splash_dotween.png)
 
-DOTween was ported to GitHub when Google Code was shut down (here lies the [original repo]
+DOTween was ported to GitHub when Google Code was shut down (here lies the [original repo])
 
 For more info, documentation, downloads, DOTween Pro, etc, visit [DOTween's official website](http://dotween.demigiant.com)
